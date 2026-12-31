@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'notebooks'))
 from ecomsphere.operations import metrics
 
 
-def batch3_context(lines, revenue):
+def batch3_context(lines,revenue):
     """Simulate the SQL results observed by metrics() for Batch 3."""
     c = Mock()
     c.batch = 3
